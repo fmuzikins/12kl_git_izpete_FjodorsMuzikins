@@ -1,0 +1,25 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20251124141248
+Username: RI\fmuzikins
+RunAs User: RI\fmuzikins
+Configuration Name: 
+Machine: P11ITC006896 (Microsoft Windows NT 10.0.26100.0)
+Host Application: powershell -ExecutionPolicy ByPass -file C:\Windows\ccmcache\c\refresh.ps1
+Process ID: 14368
+PSVersion: 5.1.26100.6899
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.6899
+BuildVersion: 10.0.26100.6899
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+PS>CommandInvocation(refresh.ps1): "refresh.ps1"
+PS>$global:?
+True
+**********************
+Windows PowerShell transcript end
+End time: 20251124141250
+**********************
